@@ -1,0 +1,13 @@
+{
+  "pi0_checkpoints": [
+    "/oss/data/your_pi0_run/grasp/model.pt",
+    "/oss/data/your_pi0_run/move_insert/model.pt",
+    "/oss/data/your_pi0_run/rotate/model.pt"
+  ],
+  "pi0_norms": [
+    "/oss/data/your_pi0_run/grasp/norm_stats.json",
+    "/oss/data/your_pi0_run/move_insert/norm_stats.json",
+    "/oss/data/your_pi0_run/rotate/norm_stats.json"
+  ],
+  "pi0_action_encoding": "physical_delta"
+}

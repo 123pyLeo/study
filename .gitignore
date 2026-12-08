@@ -1,0 +1,7 @@
+runs/
+assets/
+.deps/
+__pycache__/
+*.pt
+*.pyc
+.env
