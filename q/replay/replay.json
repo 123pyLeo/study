@@ -1,0 +1,290 @@
+{
+  "format": "dp_q_replay_v1",
+  "source": {
+    "scene_seed": 73152152,
+    "size": 3,
+    "stage": "rotate",
+    "tick": 229,
+    "rendering": "osmesa",
+    "device": "cpu",
+    "mujoco": "4.0.1",
+    "torch": "2.6.0",
+    "evaluator_sha256": "bffce109ccbe427cbd85ccd06961b07afec47ea2a0922880e9997cc1a68c9707",
+    "checkpoints": [
+      {
+        "stage": "grasp",
+        "epoch": 50,
+        "sha256": "6e8a869cb3d36da7039c0e4c986a42916d00bde2d69933a66ebc84fb8030bc6d"
+      },
+      {
+        "stage": "move_insert",
+        "epoch": 116,
+        "sha256": "06ae51a02b3c20e09c4d2857ab1b615434534c4caa06a56861157d21dbb2867b"
+      },
+      {
+        "stage": "rotate",
+        "epoch": 50,
+        "sha256": "8dd23b036489f50685266533c96f9ec3c75ea2273cef76732694ef5fab7f436d"
+      }
+    ]
+  },
+  "context": {
+    "tick": 229,
+    "stage": 2,
+    "elapsed": 0,
+    "hold": 0,
+    "near": true,
+    "last_gap": 0.0045179763426436755,
+    "rotation_start": -1.5116788230211322e-05,
+    "stage_steps": {
+      "grasp": 96,
+      "insert": 229
+    },
+    "draws": [
+      16,
+      23,
+      0
+    ]
+  },
+  "snapshot_sha256": "2732c425f36de47e0589e48cdd1090f9d5e317c088fb4bb83bbad13ea48fa089",
+  "paired_rollout_seeds": [
+    2983630234,
+    2287483148,
+    1329773648,
+    3052379818,
+    1327663523,
+    2055036668,
+    2243779139,
+    2513813907,
+    2295563493,
+    3010891642,
+    1811111825,
+    3874352571,
+    2959833995,
+    3610175017,
+    774520817,
+    2308987319,
+    3253283584,
+    1223049748,
+    602119867,
+    1156276054
+  ],
+  "arms": [
+    {
+      "name": "original",
+      "offset": null,
+      "cpu_reference_outcomes": [
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        },
+        {
+          "full": 0,
+          "phase": 0,
+          "reason": "rotate_lost_insertion"
+        }
+      ]
+    },
+    {
+      "name": "rotate_positive",
+      "offset": [
+        5,
+        0.013198351804847753
+      ],
+      "angle_deg": 0.756209854946649,
+      "cpu_reference_outcomes": [
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        },
+        {
+          "full": 1,
+          "phase": 1,
+          "reason": "rotated_60_degrees"
+        }
+      ]
+    }
+  ]
+}
