@@ -1,0 +1,51 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "scope": "Q3 assembly core-method transfer with expert-base residual Insert, original GAIL/PPO and alternating PolicySequencingTrainer; not original-paper numerical reproduction",
+  "deduplication": {
+    "prior": "tstar_assembly/runs/kuka_wrench_tstar_20261112_v2: parameterized B and SB3 residual comparison already completed; no independent matching improvement, success differences inconclusive",
+    "missing": "new original-GAIL B4M, corrected131D handoff, actual native alternating skill updates and actual successful-start buffer effect demonstrated in Q2"
+  },
+  "methods": [
+    "sequencing",
+    "tstar",
+    "chain_only",
+    "foresight_style"
+  ],
+  "seeds": [
+    123,
+    456,
+    789
+  ],
+  "initialization": "shared native GAIL A with zero deterministic residual means; expert base makes A competent; shared original GAIL Rotate4.194304M unchanged checkpoint",
+  "residual_scale": 0.02,
+  "residual_applies": "Insert only; clip(expert_action + .02*residual,-1,1) in the existing audited gripper coordinate; Rotate action mapping unchanged",
+  "training": {
+    "epochs": 2,
+    "subpolicy_update_steps": 65536,
+    "MPI_ranks_per_method": 4,
+    "rollout_length_per_rank": 1024,
+    "physical_steps_per_method_seed": 262144,
+    "algorithm": "original ps_rl_algo=gail (GAIL with PPO), source defaults, equal budget and alternating A/B updates",
+    "initial_data": "Q2 fold0 training140 states and 1400 fixed-B trials; held-out35 kept out of reward pretraining; all final test reset seeds fresh"
+  },
+  "reward_models": {
+    "tstar": "official35 demo starts + actual successful B starts; warm from Q2 full mixed f0 same-seed model, then source online D updates",
+    "chain_only": "same code but remove demo starts from D positive buffer; warm from Q2 chain_all f0 same-seed model",
+    "foresight_style": "same131D, same256x256 architecture, BCE on actual B success; 2000 initial updates, then same number of classifier updates as TSTAR using online B start success/failure labels; directly predicts probability, not exact ForeSight VLA implementation",
+    "sequencing": "native ps_use_tstar=False"
+  },
+  "shaping_weight": 10000,
+  "reward_observation": "canonical post-transition B-entry observation as in paper Eq3; already audited paper_rollout adapter reused",
+  "success_buffers": "warm with only valid existing140 upstream terminals and actual125 successful B rollout start occurrences; official adds35 demo positives; all methods share physical initial-state bank",
+  "evaluation": {
+    "cases": 100,
+    "balanced_variants": 5,
+    "grasp_prefix": "shared expert Grasp; fresh seeds300000..300099, all failures kept",
+    "A": "deterministic policy residual on expert base",
+    "B": "10 native stochastic repetitions plus one deterministic control",
+    "cross": "each learned A with its own learned B and original B0; baseline expert A0+B0 reused across training seeds",
+    "unit": "whole-chain success denominator includes Grasp and Insert failures; paired bootstrap by scenario and training seed",
+    "checkpoints": "final only; no test-driven checkpoint selection"
+  },
+  "execution": "first seed is an independently reportable pilot; subsequent already-authorized seeds and evaluations chain automatically; no automatic restart of completed valid results"
+}

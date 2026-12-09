@@ -1,0 +1,5 @@
+{
+  "__init__": true,
+  "train": true,
+  "_update_discriminator": true
+}

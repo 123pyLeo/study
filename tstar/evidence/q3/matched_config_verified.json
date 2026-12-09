@@ -1,0 +1,17 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "passed": true,
+  "allowed_differences": [
+    "demo_dir",
+    "log_dir",
+    "ps_use_tstar",
+    "q3_method",
+    "record_dir",
+    "run_name"
+  ],
+  "shared_A0": "/cpfs/data/lintao/tstar_q3_residual_native_20261113/data/insert_residual_initial.pt",
+  "shared_B0": "/cpfs/data/lintao/tstar_q3_residual_native_20261113/data/rotate_initial.pt",
+  "native_gail_and_ppo": "gail",
+  "expert_residual_scale": 0.02,
+  "smoke_results": "native_smoke_verified.json"
+}

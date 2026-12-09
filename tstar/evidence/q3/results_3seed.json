@@ -1,0 +1,124 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "stage": "Q3_all_seeds_complete",
+  "training_seeds": [
+    123,
+    456,
+    789
+  ],
+  "scenarios": 100,
+  "B_stochastic_trials_per_scenario": 10,
+  "independent_expert_A0_B0_SR": 0.11599999999999999,
+  "methods": {
+    "sequencing": {
+      "whole_chain_SR": 0.3653333333333333,
+      "with_original_B0_SR": 0.11833333333333333,
+      "Insert_SR": 0.9933333333333333,
+      "whole_chain_SR_by_training_seed": {
+        "123": 0.513,
+        "456": 0.5720000000000001,
+        "789": 0.011000000000000001
+      },
+      "own_B_deterministic_SR": 0.48333333333333334,
+      "whole_chain_95CI_crossed_seed_scenario_bootstrap": [
+        0.020975,
+        0.5820083333333333
+      ],
+      "delta_vs_independent_A0_B0": 0.2493333333333333,
+      "delta_vs_independent_95CI": [
+        -0.08199999999999999,
+        0.46667500000000006
+      ]
+    },
+    "tstar": {
+      "whole_chain_SR": 0.2856666666666667,
+      "with_original_B0_SR": 0.12266666666666666,
+      "Insert_SR": 0.9966666666666667,
+      "whole_chain_SR_by_training_seed": {
+        "123": 0.42599999999999993,
+        "456": 0.279,
+        "789": 0.152
+      },
+      "own_B_deterministic_SR": 0.4633333333333333,
+      "whole_chain_95CI_crossed_seed_scenario_bootstrap": [
+        0.16699166666666668,
+        0.42302499999999993
+      ],
+      "delta_vs_independent_A0_B0": 0.1696666666666667,
+      "delta_vs_independent_95CI": [
+        0.05099166666666666,
+        0.3053499999999999
+      ],
+      "delta_vs_sequencing": -0.07966666666666661,
+      "delta_vs_sequencing_95CI": [
+        -0.26466666666666666,
+        0.11309999999999945
+      ],
+      "delta_vs_sequencing_fixed_B0_95CI": [
+        -0.011333333333333348,
+        0.020666666666666667
+      ]
+    },
+    "chain_only": {
+      "whole_chain_SR": 0.10633333333333334,
+      "with_original_B0_SR": 0.11566666666666668,
+      "Insert_SR": 0.9866666666666667,
+      "whole_chain_SR_by_training_seed": {
+        "123": 0.07400000000000001,
+        "456": 0.021,
+        "789": 0.22400000000000006
+      },
+      "own_B_deterministic_SR": 0.22333333333333333,
+      "whole_chain_95CI_crossed_seed_scenario_bootstrap": [
+        0.025,
+        0.20204999999999973
+      ],
+      "delta_vs_independent_A0_B0": -0.009666666666666657,
+      "delta_vs_independent_95CI": [
+        -0.10170000000000001,
+        0.09269999999999982
+      ],
+      "delta_vs_sequencing": -0.25899999999999995,
+      "delta_vs_sequencing_95CI": [
+        -0.5453416666666666,
+        0.178
+      ],
+      "delta_vs_sequencing_fixed_B0_95CI": [
+        -0.021999999999999992,
+        0.015333333333333352
+      ]
+    },
+    "foresight_style": {
+      "whole_chain_SR": 0.10766666666666666,
+      "with_original_B0_SR": 0.11366666666666665,
+      "Insert_SR": 0.95,
+      "whole_chain_SR_by_training_seed": {
+        "123": 0.262,
+        "456": 0.035,
+        "789": 0.026000000000000002
+      },
+      "own_B_deterministic_SR": 0.07333333333333333,
+      "whole_chain_95CI_crossed_seed_scenario_bootstrap": [
+        0.020333333333333335,
+        0.255
+      ],
+      "delta_vs_independent_A0_B0": -0.008333333333333331,
+      "delta_vs_independent_95CI": [
+        -0.1133416666666667,
+        0.141
+      ],
+      "delta_vs_sequencing": -0.2576666666666666,
+      "delta_vs_sequencing_95CI": [
+        -0.501,
+        0.0010499999999997298
+      ],
+      "delta_vs_sequencing_fixed_B0_95CI": [
+        -0.033,
+        0.019333333333333327
+      ]
+    }
+  },
+  "controls": "native alternating GAIL/PPO; all methods same initial A/B, base residual interface, training budget and warm data; own_B and B0 crossed evaluation",
+  "scope": "assembly transfer and Foresight-style probability reward; no original-paper numerical reproduction",
+  "uncertainty": "crossed resampling of training seeds and shared scenario blocks, retaining each case10 B trials; one-seed pilot does not estimate training-seed variability"
+}

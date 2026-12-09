@@ -1,0 +1,17 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "complete": true,
+  "sampling_unchanged": true,
+  "stock_demonstration_only_initialization": true,
+  "no_historical_buffer_prefill": true,
+  "no_discriminator_warmstart": true,
+  "all3seeds_training_evaluation_complete": true,
+  "same200scenes": true,
+  "K30_every_valid_state": true,
+  "full_population_analysis": true,
+  "split_half_independent_check": true,
+  "Feishu_not_modified": true,
+  "all_expected_outputs_present": true,
+  "configuration_lock_verified": true,
+  "original_Agent_initializer_sampler_loss_AST_verified": true
+}

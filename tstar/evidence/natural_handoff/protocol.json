@@ -1,0 +1,72 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "objective": "Check spontaneous D-vs-downstream-success order reversals in actual TSTAR training, with official demonstration-only initial buffers and uniform source sampling.",
+  "dedup": {
+    "historical_records": "/cpfs/data/lintao/tstar_q3_residual_native_20261113/protocol.json",
+    "historical_difference": "Q3Agent prefilled warm140/125 history and warmD; do not use as strict primary no-intervention evidence. Historical replay audit retained separately.",
+    "new_necessary_evidence": "No completed3seed native alternating run with only stock PolicySequencingAgent initialization and no custom replay/D warmstart."
+  },
+  "agent": "unmodified PolicySequencingAgent; no Q3Agent initialization override",
+  "buffer_init": "Only _dataset.initial_obs and _dataset.terminal_obs from official Agent constructor; assert against dataset for everyrank",
+  "sampling": "exact original np.random.randint uniform perbuffer, no reweighting, no source replacement",
+  "environment": "existingMuJoCoInsert\u2192Rotatecoretransfer, unchanged expert-base+.02native residual interface",
+  "initial_skills": "same existing insert_residual_initial.pt androtate_initial.pt; no policy quality selection",
+  "seeds": [
+    123,
+    456,
+    789
+  ],
+  "training": {
+    "MPI_ranks": 4,
+    "subpolicy_steps": 65536,
+    "epochs": 2,
+    "total_steps_per_seed": 262144,
+    "algorithm": "sourceGAIL/PPO",
+    "discriminator": "sourceLSGANandGP10, randomstockinitialization"
+  },
+  "evaluation": {
+    "natural_cases_per_seed": 200,
+    "prefix_scene_seeds": [
+      700000,
+      700199
+    ],
+    "same_scene_ids_across_all3seeds": true,
+    "stochastic_Rotate_repetitions_every_valid_state": 30,
+    "deterministic_control_every_valid_state": 1,
+    "stochastic_rng": "430000000+scene_index*100+trial_index, sameacross checkpoints",
+    "main_analysis": "all200scenesperseed, allnaturalvalidhandoffs; report failed upstream denominator separately; globalandwithinvariantspearman andallwithinvariantpairdiscordance",
+    "independent_check": "first15 andlast15 ofsame30rollouts, identicalfor every state; examplesselectedusingfirst15andDonly, last15confirms;no new subset eval",
+    "original49_48_table": "preserved separately, notused as the baseline for this natural-run diagnostic"
+  },
+  "execution": [
+    "official_initializer_smoke",
+    "3seeds_native_training",
+    "eachseed_same200naturalstates_and30executions",
+    "fullcohort_order_analysis",
+    "within30_split_half_check",
+    "reports_and_configuration_audit"
+  ],
+  "local_request": {
+    "JobMaxRunningTimeMinutes": 0,
+    "training_CPUs": 4,
+    "evaluation_CPUs": 8,
+    "GPU": 0,
+    "entrypoint": "/cpfs/data/lintao/tstar_natural_official_init_20261118/pipeline.py"
+  },
+  "overnight_scope": {
+    "training_unchanged": true,
+    "no_new_sampling_intervention": true,
+    "no_positive_source_replacement": true,
+    "no_historical_prefill": true,
+    "no_D_warmstart": true,
+    "Feishu_edits": false,
+    "deliverables": [
+      "morning_report.txt",
+      "protocol_zh.txt",
+      "main_results.csv",
+      "results.json",
+      "verification.json"
+    ],
+    "do_not_change_config_after_lock": true
+  }
+}

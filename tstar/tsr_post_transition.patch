@@ -1,0 +1,12 @@
+--- a/policy_sequencing_rollout.py
++++ b/policy_sequencing_rollout.py
+@@ -137,3 +137,3 @@
+                     if next_subtask < self._n_subtask and config.ps_use_tstar:
+-                        reward_tstar = agent.predict_tstar_reward(ob, next_subtask)
++                        reward_tstar = agent.predict_tstar_reward(ob_next, next_subtask)
+                         reward += config.ps_tstar_reward * reward_tstar
+@@ -284,3 +284,3 @@
+                 if next_subtask < self._n_subtask and config.ps_use_tstar:
+-                    reward_tstar = agent.predict_tstar_reward(ob, next_subtask)
++                    reward_tstar = agent.predict_tstar_reward(ob_next, next_subtask)
+                     reward += config.ps_tstar_reward * reward_tstar

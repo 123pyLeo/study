@@ -1,0 +1,26 @@
+{
+  "JobMaxRunningTimeMinutes": 0,
+  "phase": "paper_and_source_alignment",
+  "official_training_started": false,
+  "prototype_results_are_official_reproduction": false,
+  "root_commit": "172f1334cacdc81e2483125a87d9283cd64bcb70",
+  "source_sha256": {
+    "README.md": "b3f1150d4c15a2648026f9f7b4b5da53825cb1d6779dd9c31b755920968a0572",
+    "run.py": "8fea4e4ba2dec8c2e066ca6dc4f11e3e04ba6bd7a4c1876b542b79cd2e143ca2",
+    "policy_sequencing_agent.py": "6427ef06d6eb7ab43de462b51b11b45fdf1a98076dbd728cefcfebd941cbe88d",
+    "policy_sequencing_rollout.py": "a07a61fe6e8f5e897dbef02f3449e78e72359ad0d5b9a05162e92c4f22af381c",
+    "policy_sequencing_trainer.py": "4b8c90c8a6e1b2a7411f61dfc7a57ff0f27b18784edaa85324ef76746e293fce",
+    "policy_sequencing_config.py": "b8289d52df6ff4cd68fc582895aa8b75d3bd77836fd883f3f7ec2a9a9ce55a6c"
+  },
+  "paper_sha256": "9eaeb0a7d3c69dfc4acc0df4b6a439b33445f63486f766f6809ab29bf6160c18",
+  "expected_furniture_commit": "ada8894816fa8f65f795174ab3394b53bbcbeca0",
+  "expected_method_commit": "11bc2ac1b89a0f2e772bd092a87ec2415a785617",
+  "runtime_requirements_from_readme": {
+    "python": "3.6",
+    "mujoco": "2.1 (2.0 also supported)"
+  },
+  "runtime_validation": "Python 3.6.15 executable verified; MuJoCo 2.1 downloaded; Python package installation in progress",
+  "source_fetch": "complete; furniture worktree migrated to OSS; Git objects retained on local POSIX filesystem",
+  "furniture_commit": "ada8894816fa8f65f795174ab3394b53bbcbeca0",
+  "dmc2gym_commit": "06f7e335d988b17145947be9f6a76f557d0efe81"
+}

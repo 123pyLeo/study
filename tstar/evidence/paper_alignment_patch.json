@@ -1,0 +1,14 @@
+{
+  "reason": "paper Eq.(3) uses actual post-transition terminal state; source scores pre-transition ob while collecting ob_next. Both source and adapted versions retained.",
+  "original_file": "src/policy_sequencing_rollout.py",
+  "adapted_file": "src/paper_rollout.py",
+  "exact_replacement": {
+    "before": "reward_tstar = agent.predict_tstar_reward(ob, next_subtask)",
+    "after": "reward_tstar = agent.predict_tstar_reward(ob_next, next_subtask)"
+  },
+  "replacement_count": 2,
+  "shared_by_both_groups": true,
+  "discriminator_loss_unchanged": true,
+  "default_AMP_reward_retained": true,
+  "JobMaxRunningTimeMinutes": 0
+}
