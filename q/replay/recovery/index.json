@@ -1,0 +1,556 @@
+{
+  "format": "dp_q_recovery_trajectory_archive_v1",
+  "source_backend": "cpu/osmesa",
+  "created_utc": "2026-12-10T06:18:12+00:00",
+  "mujoco": "4.0.1",
+  "torch": "2.6.0",
+  "source_checkpoints": [
+    {
+      "stage": "grasp",
+      "epoch": 50,
+      "sha256": "6e8a869cb3d36da7039c0e4c986a42916d00bde2d69933a66ebc84fb8030bc6d"
+    },
+    {
+      "stage": "move_insert",
+      "epoch": 116,
+      "sha256": "06ae51a02b3c20e09c4d2857ab1b615434534c4caa06a56861157d21dbb2867b"
+    },
+    {
+      "stage": "rotate",
+      "epoch": 50,
+      "sha256": "8dd23b036489f50685266533c96f9ec3c75ea2273cef76732694ef5fab7f436d"
+    }
+  ],
+  "source_evaluator_sha256": "bffce109ccbe427cbd85ccd06961b07afec47ea2a0922880e9997cc1a68c9707",
+  "stage_names": [
+    "grasp",
+    "insert",
+    "rotate"
+  ],
+  "replay_offsets": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "recovery_fraction_of_reference": 0.5,
+  "failure_trajectories": 18,
+  "failure_snapshots": 790,
+  "matched_reference_trajectories": 47,
+  "matched_reference_snapshots": 159,
+  "paired_seed_assignments": 870,
+  "failed": [
+    {
+      "directory": "failed/grasp/73152040",
+      "seed": 73152040,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "52bc7e86ad6cffc0048320a400bd09e8e94124477bc64d55b9212767a8a56040",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/grasp/73152075",
+      "seed": 73152075,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "9d0faea40adf9afbca0d4bbd5f3b90592f564619a4fbc7bba76478eabbb8dac8",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/grasp/73152125",
+      "seed": 73152125,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "b461ad84a5a3da18e6a838981b7a983265adbf0e0ac3bde2fe71b6f6ff4ec6f7",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 4
+    },
+    {
+      "directory": "failed/grasp/73152140",
+      "seed": 73152140,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "c67aa57a33574d5536c0e4edc40f18be48d4814ac04f285833d6d5fd3d6e9e4b",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/grasp/73152145",
+      "seed": 73152145,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "108357ac5e8f94b7487ab0cdc1fccd08edd22b09ac867b15014baa28f5de1354",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/grasp/73152165",
+      "seed": 73152165,
+      "size": 1,
+      "snapshots": 27,
+      "snapshot_sha256": "fbee1078aefda00c46371384232df054d1cbafc258103342bdffb2be88ba535e",
+      "stage": "grasp",
+      "planned_origin_points": 5,
+      "recorded_replay_points": 1
+    },
+    {
+      "directory": "failed/insert/73152039",
+      "seed": 73152039,
+      "size": 5,
+      "snapshots": 50,
+      "snapshot_sha256": "91f656bfb480a4dee1ba364c20f5f32ff8ff457a0f3f6cce78b9a64b0983baaa",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/insert/73152052",
+      "seed": 73152052,
+      "size": 3,
+      "snapshots": 54,
+      "snapshot_sha256": "a69f172f0f4eaf003b7c56d5e49fb597c2a8c8e55c0103378acea48ba948eeed",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/insert/73152057",
+      "seed": 73152057,
+      "size": 3,
+      "snapshots": 54,
+      "snapshot_sha256": "b717967629af8db6927d8355c041b396131154303df1f6d35a2ffd9d5f00e560",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 2
+    },
+    {
+      "directory": "failed/insert/73152067",
+      "seed": 73152067,
+      "size": 3,
+      "snapshots": 52,
+      "snapshot_sha256": "929850f347642615178a918928aed191708226b888da14f4622127a4eff9ff93",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 1
+    },
+    {
+      "directory": "failed/insert/73152110",
+      "seed": 73152110,
+      "size": 1,
+      "snapshots": 55,
+      "snapshot_sha256": "65bcc358628ad00838a243a6f19874301111ab0da995452f91ae1965e7df16c7",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/insert/73152160",
+      "seed": 73152160,
+      "size": 1,
+      "snapshots": 55,
+      "snapshot_sha256": "2d1bf21d8cc297c851d6a46a72141c80e22de8dacf6469beb9237f770b887439",
+      "stage": "insert",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152044",
+      "seed": 73152044,
+      "size": 5,
+      "snapshots": 43,
+      "snapshot_sha256": "12cbf5c19960f3c03998c584344f1c10a44343e316c92ee684864c3a2aecc6fa",
+      "stage": "rotate",
+      "planned_origin_points": 6,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152054",
+      "seed": 73152054,
+      "size": 5,
+      "snapshots": 51,
+      "snapshot_sha256": "108abae68db16fa0f6c8eb7e753c5fff31f09685cbb40f01975175dc7a9e426e",
+      "stage": "rotate",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152097",
+      "seed": 73152097,
+      "size": 3,
+      "snapshots": 46,
+      "snapshot_sha256": "6c087fe8808f6cb7135ee3b8496716b1c05c94d7d3fde4b695fd529e13b8c276",
+      "stage": "rotate",
+      "planned_origin_points": 6,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152099",
+      "seed": 73152099,
+      "size": 5,
+      "snapshots": 53,
+      "snapshot_sha256": "e72d7c47e2d557e1a2c7eeb0dd82e7993d44d01c0b83aeba8f8613c34256471f",
+      "stage": "rotate",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152116",
+      "seed": 73152116,
+      "size": 2,
+      "snapshots": 55,
+      "snapshot_sha256": "b26279bb1ece93c0aeb6387dc6a587d4abcc009cf27557b616d2c945c4e64e9e",
+      "stage": "rotate",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    },
+    {
+      "directory": "failed/rotate/73152169",
+      "seed": 73152169,
+      "size": 5,
+      "snapshots": 60,
+      "snapshot_sha256": "3e0fa8388da3ca094e16479971937db65db817bb27823b5567f0e763b3f51d75",
+      "stage": "rotate",
+      "planned_origin_points": 7,
+      "recorded_replay_points": 5
+    }
+  ],
+  "reference": [
+    {
+      "directory": "reference/73152030",
+      "seed": 73152030,
+      "size": 1,
+      "snapshots": 7,
+      "snapshot_sha256": "a9e2c2ccc601448a0c54856ea8b3930f24efe49131b49f50c11978a55aa6bc42"
+    },
+    {
+      "directory": "reference/73152031",
+      "seed": 73152031,
+      "size": 2,
+      "snapshots": 2,
+      "snapshot_sha256": "30130d95e69789b33bb32e6ddc23d9934674b029d45a450a5d83642ddd31d22f"
+    },
+    {
+      "directory": "reference/73152032",
+      "seed": 73152032,
+      "size": 3,
+      "snapshots": 3,
+      "snapshot_sha256": "0262382db1b0f60dfb32c4ef7f8feb6d3cc59fa4ea32bf82339c9c903707978f"
+    },
+    {
+      "directory": "reference/73152034",
+      "seed": 73152034,
+      "size": 5,
+      "snapshots": 9,
+      "snapshot_sha256": "5fcd818a409f1cf58e9d57e23ae0ce5d564186726da40e133c7aba690189d427"
+    },
+    {
+      "directory": "reference/73152035",
+      "seed": 73152035,
+      "size": 1,
+      "snapshots": 8,
+      "snapshot_sha256": "6cdf7827b854fab318074acc141c77132af7bbbb434697332b525f7e3e9a0436"
+    },
+    {
+      "directory": "reference/73152036",
+      "seed": 73152036,
+      "size": 2,
+      "snapshots": 2,
+      "snapshot_sha256": "d9f252652fedbc4eabc2d8a559f99cd7dd472bf6b2834d80249e63301c525cf7"
+    },
+    {
+      "directory": "reference/73152037",
+      "seed": 73152037,
+      "size": 3,
+      "snapshots": 4,
+      "snapshot_sha256": "ddb8d7185f890bd10a4862556d8610339de3ad5b7d934503ecfa4a786367a067"
+    },
+    {
+      "directory": "reference/73152041",
+      "seed": 73152041,
+      "size": 2,
+      "snapshots": 1,
+      "snapshot_sha256": "f34f925e4d60d3ff914b6f4fc01d8990ef3c39a3717d397f77fd37423e50c5b5"
+    },
+    {
+      "directory": "reference/73152042",
+      "seed": 73152042,
+      "size": 3,
+      "snapshots": 3,
+      "snapshot_sha256": "8a8f67af3c6e1ab096f687196a5367b947b2c2ac581374d08630ce2d9f942216"
+    },
+    {
+      "directory": "reference/73152045",
+      "seed": 73152045,
+      "size": 1,
+      "snapshots": 8,
+      "snapshot_sha256": "307f08935857208bbe22fbb65053755f4e5d1ec55381d408fec5ae7fbe284228"
+    },
+    {
+      "directory": "reference/73152047",
+      "seed": 73152047,
+      "size": 3,
+      "snapshots": 4,
+      "snapshot_sha256": "d6212290128c0c72d8cd0fa911ee671cd576b07d3047699133e0bdbbf7a59e67"
+    },
+    {
+      "directory": "reference/73152049",
+      "seed": 73152049,
+      "size": 5,
+      "snapshots": 10,
+      "snapshot_sha256": "d517ed3205c6c07e538b17b8c258c140abd2b2e04f7988076e44c1e07b5cc57b"
+    },
+    {
+      "directory": "reference/73152050",
+      "seed": 73152050,
+      "size": 1,
+      "snapshots": 3,
+      "snapshot_sha256": "f6d3d1bfa6b638b7e6232cc5e7d5704f969992c5946520681df66979d029184c"
+    },
+    {
+      "directory": "reference/73152055",
+      "seed": 73152055,
+      "size": 1,
+      "snapshots": 4,
+      "snapshot_sha256": "58bd0320718e61bd032e4428e364491dba0b5970d8de8b474b68cb9f95eb2794"
+    },
+    {
+      "directory": "reference/73152059",
+      "seed": 73152059,
+      "size": 5,
+      "snapshots": 8,
+      "snapshot_sha256": "db3b5ffff49553936ec953c963a2582b92b6356e9576111c879a61c9281c15b3"
+    },
+    {
+      "directory": "reference/73152060",
+      "seed": 73152060,
+      "size": 1,
+      "snapshots": 4,
+      "snapshot_sha256": "df3887a75de5bd8db661ee050cd51c9d9db3d59b827bfc02a5a8cc84e63a2b9d"
+    },
+    {
+      "directory": "reference/73152062",
+      "seed": 73152062,
+      "size": 3,
+      "snapshots": 2,
+      "snapshot_sha256": "1f2fef0ad1e6342196dc5a54333d3484d5de15d6f6ab9b36a2734addb4a2f2fd"
+    },
+    {
+      "directory": "reference/73152064",
+      "seed": 73152064,
+      "size": 5,
+      "snapshots": 8,
+      "snapshot_sha256": "22a4ba79c3b03f3e9eaae0878ae720f675b1377700f2c661009f950baab4c9f8"
+    },
+    {
+      "directory": "reference/73152065",
+      "seed": 73152065,
+      "size": 1,
+      "snapshots": 6,
+      "snapshot_sha256": "22aa86027a6c017a6a2334c7e9df995ff916134c72ebdad71c848110905d0509"
+    },
+    {
+      "directory": "reference/73152070",
+      "seed": 73152070,
+      "size": 1,
+      "snapshots": 2,
+      "snapshot_sha256": "f8299c969234fa8d21667b4828d597ff56a92fd05b43703c705c71b870be08b6"
+    },
+    {
+      "directory": "reference/73152072",
+      "seed": 73152072,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "1b30d9a248a2da84f57e69eb13fdeb6282a3478fda12288b634214e59aa96f8e"
+    },
+    {
+      "directory": "reference/73152074",
+      "seed": 73152074,
+      "size": 5,
+      "snapshots": 3,
+      "snapshot_sha256": "e1395a1318b7a8dc21da31d7496b5dfd7bfa87c278cc48554dbc21f78e8bc772"
+    },
+    {
+      "directory": "reference/73152077",
+      "seed": 73152077,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "329a4a5c572a2aa4d4ff31a49bec3eea6e8e759a25360cf5fadac8463ad15047"
+    },
+    {
+      "directory": "reference/73152079",
+      "seed": 73152079,
+      "size": 5,
+      "snapshots": 4,
+      "snapshot_sha256": "3b64cc5de17f580a3d9b9fff635edde519002d1542ce8f46ed2c5d00bbe636ec"
+    },
+    {
+      "directory": "reference/73152080",
+      "seed": 73152080,
+      "size": 1,
+      "snapshots": 5,
+      "snapshot_sha256": "cbf155c016fa9c04368731617235c722c63c0237dc6a7fdb11bebee76759a10b"
+    },
+    {
+      "directory": "reference/73152084",
+      "seed": 73152084,
+      "size": 5,
+      "snapshots": 3,
+      "snapshot_sha256": "135566496f1338eff4b17b6f7bf599bedf8a02576e0e2bf5a2279241a6573f0d"
+    },
+    {
+      "directory": "reference/73152085",
+      "seed": 73152085,
+      "size": 1,
+      "snapshots": 2,
+      "snapshot_sha256": "a56733bd2dd3c7fa44c67a2ce0b871ff49c65243e5616d7a8c48e2807ace6b1c"
+    },
+    {
+      "directory": "reference/73152086",
+      "seed": 73152086,
+      "size": 2,
+      "snapshots": 3,
+      "snapshot_sha256": "41bcc128d32685565d2df918d343d6e5a9e431d46ef14fb7897448e65bdbc0f5"
+    },
+    {
+      "directory": "reference/73152087",
+      "seed": 73152087,
+      "size": 3,
+      "snapshots": 2,
+      "snapshot_sha256": "be0d297c6aa6528dd9bf7502afb0585c6df38edb4fdc8019a4693ce704b34ffd"
+    },
+    {
+      "directory": "reference/73152089",
+      "seed": 73152089,
+      "size": 5,
+      "snapshots": 4,
+      "snapshot_sha256": "2b44995daadce0526743f54a6bb51c75be13244b6a77ef2d7a6e5ff63da01a58"
+    },
+    {
+      "directory": "reference/73152092",
+      "seed": 73152092,
+      "size": 3,
+      "snapshots": 2,
+      "snapshot_sha256": "2574559bd8724c4d983a4493e8b2fa6155961d3f562daaf2b770db31a2a489e3"
+    },
+    {
+      "directory": "reference/73152106",
+      "seed": 73152106,
+      "size": 2,
+      "snapshots": 3,
+      "snapshot_sha256": "9db22234b521ccdb0a12407c6220bac6500e6d1b20700ce015c833d76d0510ed"
+    },
+    {
+      "directory": "reference/73152107",
+      "seed": 73152107,
+      "size": 3,
+      "snapshots": 2,
+      "snapshot_sha256": "158ee276e67e87396b361d6ecf71c12c48cb9b930eaa8ce572032055424df8ae"
+    },
+    {
+      "directory": "reference/73152109",
+      "seed": 73152109,
+      "size": 5,
+      "snapshots": 1,
+      "snapshot_sha256": "7d46cdfb74c7484fe1a717498708c374181ca668d4716d4d6a28d7d06391cd95"
+    },
+    {
+      "directory": "reference/73152112",
+      "seed": 73152112,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "535ee3a8a7026566c2b0966b6db6e4c1f9d4e12573aec8abcb606243934377ec"
+    },
+    {
+      "directory": "reference/73152114",
+      "seed": 73152114,
+      "size": 5,
+      "snapshots": 2,
+      "snapshot_sha256": "4174759f2e0e3548f4f79456694e9f765d45e0e4b92171e2613e7807a41f9b06"
+    },
+    {
+      "directory": "reference/73152115",
+      "seed": 73152115,
+      "size": 1,
+      "snapshots": 4,
+      "snapshot_sha256": "fbf4136f6dddc2c40b85fcd4ba2eecc7bb4ab06d99990923238046dfd0896f55"
+    },
+    {
+      "directory": "reference/73152122",
+      "seed": 73152122,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "c290f22291188d6d57fb0941c920a5155a0f094bca77517f90356cd52f4554a0"
+    },
+    {
+      "directory": "reference/73152126",
+      "seed": 73152126,
+      "size": 2,
+      "snapshots": 2,
+      "snapshot_sha256": "a84aec65013c162fd10161371c31f49dd303ed6c88cf6becd567e5c47fb8ce36"
+    },
+    {
+      "directory": "reference/73152130",
+      "seed": 73152130,
+      "size": 1,
+      "snapshots": 1,
+      "snapshot_sha256": "bbf791a79ace1b61391e199b45384665bebcb7f41f957083a8a2a278584c04f9"
+    },
+    {
+      "directory": "reference/73152131",
+      "seed": 73152131,
+      "size": 2,
+      "snapshots": 2,
+      "snapshot_sha256": "ab49f53056d8d45484b8c2ff8fdfd5c2acdc43faae9f0fab8d8660a2541de35f"
+    },
+    {
+      "directory": "reference/73152132",
+      "seed": 73152132,
+      "size": 3,
+      "snapshots": 2,
+      "snapshot_sha256": "d81e4bff84a401a168cc6b094dfb89bd9c6e5f16ba738fd499deebbb0f708b7b"
+    },
+    {
+      "directory": "reference/73152134",
+      "seed": 73152134,
+      "size": 5,
+      "snapshots": 2,
+      "snapshot_sha256": "8f57304cd43edd1709ec9db020fa918462500db60db01dfb58aea98facb18f43"
+    },
+    {
+      "directory": "reference/73152137",
+      "seed": 73152137,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "804accf836da17dbf563b97b487b2d8891612dbfb773656719124bd544520ef5"
+    },
+    {
+      "directory": "reference/73152159",
+      "seed": 73152159,
+      "size": 5,
+      "snapshots": 3,
+      "snapshot_sha256": "2aed7c72e27b9306ac00bd83acba6adbbe5e9089503cee4cbf605b216f21c40b"
+    },
+    {
+      "directory": "reference/73152172",
+      "seed": 73152172,
+      "size": 3,
+      "snapshots": 1,
+      "snapshot_sha256": "8e62ecef03fa5deeae80c4b73aff1cb71ccf54d0d8359f41b566eb3cda253abf"
+    },
+    {
+      "directory": "reference/73152175",
+      "seed": 73152175,
+      "size": 1,
+      "snapshots": 3,
+      "snapshot_sha256": "2290897f8075a58e35924cc9f7f9bc9fdd9a9f427f13ad099ed1869fae24cd01"
+    }
+  ]
+}
